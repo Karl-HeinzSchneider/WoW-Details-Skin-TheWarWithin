@@ -134,7 +134,7 @@ One TOC with a comma-separated `## Interface` line (numbers taken from the insta
 
 | Client        | Version | Interface | Details! flavor TOC   |
 | ------------- | ------- | --------- | --------------------- |
-| Retail        | 12.1.5  | `120105`  | `Details.toc`         |
+| Retail        | 12.1.7  | `120107`  | `Details.toc`         |
 | Mists Classic | 5.5.4   | `50504`   | `Details_Mists.toc`   |
 | Anniversary   | 2.5.6   | `20506`   | `Details_TBC.toc`     |
 | Classic Era   | 1.15.9  | `11509`   | `Details_Classic.toc` |
